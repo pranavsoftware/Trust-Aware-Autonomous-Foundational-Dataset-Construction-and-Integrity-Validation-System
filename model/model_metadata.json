@@ -1,0 +1,42 @@
+{
+  "training_date": "2026-02-28T14:34:57.070818",
+  "n_samples": 1000,
+  "n_features": 14,
+  "train_accuracy": 0.825,
+  "model_type": "LogisticRegression",
+  "used_sample_weights": true,
+  "mean_trust_score": 0.7844656133440142,
+  "dataset_source": "Adult Census Income",
+  "integrity_certificate": {
+    "certificate": {
+      "version": 1,
+      "timestamp": "2026-02-28T14:34:12.476931",
+      "num_samples": 1000,
+      "merkle_root": "5a88623df1b6d486840a224cb8c79286f053099361f979828a43ea8666075b04",
+      "statistics": {
+        "mean_trust_score": 0.7844656133440142,
+        "std_trust_score": 0.03027069678593279,
+        "min_trust_score": 0.5933903602212482,
+        "max_contamination_score": 0.9252187088300172,
+        "mean_contamination_score": 0.1704594075019017,
+        "aggregate_bias_score": 0.0
+      },
+      "validation_stages_passed": [
+        "data_ingestion",
+        "trust_scoring",
+        "bias_detection",
+        "adversarial_detection",
+        "cryptographic_lineage",
+        "adaptive_reweighting"
+      ],
+      "compliance": {
+        "min_trust_threshold": 0.3,
+        "max_contamination_threshold": 0.7,
+        "max_bias_threshold": 0.3
+      }
+    },
+    "signature": "42ae781cc2a87a4a7a4c2273f8b2787f3f290918d88479a94dda3035ed5e0136",
+    "signature_algorithm": "SHA256"
+  },
+  "test_accuracy": 0.798
+}
